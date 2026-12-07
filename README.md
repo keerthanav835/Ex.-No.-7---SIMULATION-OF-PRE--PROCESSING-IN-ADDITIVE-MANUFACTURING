@@ -38,15 +38,16 @@
 ### ●	Select the options of process of pre-processing in the sequence in which they are shown.
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
-## OUTPUT:
-![123_1](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ec8dafd7-cb7c-4a5b-936c-41e86a32a9da)
-![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
-![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
 ## Output:
+<img width="1908" height="907" alt="Screenshot 2026-12-07 183303" src="https://github.com/user-attachments/assets/49d28c61-b6b7-4fbf-8219-eea5385ba788" />
+<img width="1882" height="893" alt="Screenshot 2026-12-07 183353" src="https://github.com/user-attachments/assets/0e6af88d-a13f-4a38-80a2-631fdd0abaac" />
+<img width="1901" height="883" alt="Screenshot 2026-12-07 182830" src="https://github.com/user-attachments/assets/c40cae26-9cc3-456b-bddc-818437cf5b69" />
 
-### Name:
-### Register Number:
+
+
+### Name: keerthana V
+### Register Number:26011011
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
